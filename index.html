@@ -104,7 +104,8 @@ section[id]{ scroll-margin-top:118px; }                          /* R-60 */
 .hero .wrap{ display:grid; gap:40px; padding:44px 0 88px; align-items:center; }
 @media (min-width:900px){ .hero .wrap{ grid-template-columns:minmax(0,6fr) minmax(0,5fr); gap:72px; padding:76px 0 120px; } }
 .badge-logo{ width:96px; height:96px; margin-bottom:22px; }  /* 로고 이미지 자체가 원 */
-.hero h1{ margin-top:14px; font-weight:600; font-size:clamp(1.8rem,4.6vw,2.8rem); line-height:1.4; letter-spacing:-.02em; }
+.hero h1{ margin-top:14px; font-family:var(--serif); font-weight:500; font-size:clamp(2.4rem,6vw,3.8rem); line-height:1.12; letter-spacing:0; }
+.hero h1 em{ font-style:italic; color:var(--rose); }
 .hero .lead{ margin-top:16px; color:var(--soft); }
 .hero .pic{ position:relative; margin:0; }
 .hero .pic::before{ content:""; position:absolute; inset:-18px -18px auto auto; width:78%; aspect-ratio:1; border:1px solid var(--gold); border-radius:50%; z-index:-1; }
@@ -214,11 +215,11 @@ section[id]{ scroll-margin-top:118px; }                          /* R-60 */
       <div class="reveal">
         <img class="badge-logo" src="ru-logo.webp" alt="Re&amp;u BEAUTY 로고" width="480" height="480" />
         <p class="label">Waxing · Eyelash · Nail</p>
-        <h1>합리적인 가격으로<br />꾸준한 관리 <span class="nw">받으실 수 있는 곳</span></h1>
-        <p class="lead">커플 왁싱, 남녀 브라질리언 왁싱 전문 · <span class="nw">속눈썹 펌 / 연장 /</span> <span class="nw">펌+포인트 연장</span> / 패디플래닝</p>
+        <h1>Steady care,<br /><em>reasonably</em> priced.</h1>
+        <p class="lead">Couple &amp; Brazilian waxing for him and her · <span class="nw">Lash perm</span> · <span class="nw">Lash extension</span> · <span class="nw">Perm + point extension</span></p>
         <div class="cta">
-          <a class="btn fill" href="https://open.kakao.com/o/sPKUVdgf" target="_blank" rel="noopener">카톡 예약 문의</a>
-          <a class="btn" href="tel:050714310094">전화하기</a>
+          <a class="btn fill" href="https://open.kakao.com/o/sPKUVdgf" target="_blank" rel="noopener">Book on KakaoTalk</a>
+          <a class="btn" href="tel:050714310094">Call</a>
         </div>
       </div>
       <figure class="pic reveal"><img src="ru-hero.webp" alt="속눈썹 펌 시술 후 눈매" width="900" height="1125" fetchpriority="high" /></figure>
@@ -227,7 +228,7 @@ section[id]{ scroll-margin-top:118px; }                          /* R-60 */
 
   <section class="sec alt" id="promise" aria-labelledby="promise-h">
     <div class="wrap">
-      <div class="head c reveal"><p class="label k">리앤유뷰티는</p><h2 id="promise-h" class="h2">Re<em>&amp;</em>u Promise</h2></div>
+      <div class="head c reveal"><p class="label">Who we are</p><h2 id="promise-h" class="h2">Re<em>&amp;</em>u Promise</h2></div>
       <ul class="promise">
         <li class="reveal"><span class="no">01</span><h3>1:1 맞춤 디자인</h3><p>10년 경력 원장의 섬세한 <span class="nw">1:1 맞춤 디자인</span></p></li>
         <li class="reveal"><span class="no">02</span><h3>퍼스널 시술</h3><p>개개인의 특성을 고려한 퍼스널 시술</p></li>
@@ -243,7 +244,7 @@ section[id]{ scroll-margin-top:118px; }                          /* R-60 */
 
   <section class="sec" id="waxing" aria-labelledby="waxing-h">
     <div class="wrap">
-      <div class="head reveal"><p class="label k">남녀 왁싱</p><h2 id="waxing-h" class="h2">Waxing</h2><p class="sub">커플 왁싱, 남녀 브라질리언 왁싱 전문</p></div>
+      <div class="head reveal"><p class="label">For him &amp; her</p><h2 id="waxing-h" class="h2">Waxing</h2><p class="sub">Couple waxing · Brazilian waxing for men and women</p></div>
       <div class="split">
         <ul class="svc reveal">
           <li><h3>커플 왁싱 <small>Couple</small></h3></li>
@@ -262,7 +263,7 @@ section[id]{ scroll-margin-top:118px; }                          /* R-60 */
 
   <section class="sec alt" id="eyelash" aria-labelledby="eyelash-h">
     <div class="wrap">
-      <div class="head c reveal"><p class="label k">속눈썹</p><h2 id="eyelash-h" class="h2">Eyelash</h2><p class="sub">눈매에 맞게 퍼스널 디자인으로 시술합니다</p></div>
+      <div class="head c reveal"><p class="label">Lash care</p><h2 id="eyelash-h" class="h2">Eyelash</h2><p class="sub">Personal design for every eye shape</p></div>
       <div class="cards">
         <article class="card reveal"><p class="en">Lash Perm</p><h3>속눈썹 펌</h3><p>끊긴 모까지 빠짐 없이 컬 up ! 눈매에 맞는 컬링 · 펌제 시간 최소화 · 노글루 · 영양•수분</p><p class="tip">잘못된 뷰러 사용은 속눈썹 <span class="nw">뽑히고 끊어져요</span></p></article>
         <article class="card reveal"><p class="en">Extension</p><h3>속눈썹 연장</h3><p>세안하시면 일반 연장 ! 세럼 바르면 마스카라 연장 ! (투명,블랙 있어요) 두가지로 연출 가능합니다</p><p class="tip">마스카라 사용은 절대 금지!!! 세럼 구매는 최소 하루 전 연락해주세요</p></article>
@@ -282,7 +283,7 @@ section[id]{ scroll-margin-top:118px; }                          /* R-60 */
 
   <section class="sec" id="booking" aria-labelledby="booking-h">
     <div class="wrap">
-      <div class="head c reveal"><p class="label k">예약 안내</p><h2 id="booking-h" class="h2">Booking</h2><p class="sub">상담 및 문의 환영입니다</p></div>
+      <div class="head c reveal"><p class="label">How to book</p><h2 id="booking-h" class="h2">Booking</h2><p class="sub">Questions are always welcome</p></div>
       <ol class="steps">
         <li class="reveal"><h3>2-3일 전 예약</h3><p>당일 예약은 어려우니 적어도 2-3일 전 예약 부탁드립니다.</p></li>
         <li class="reveal"><h3>예약금 확인</h3><p>예약금 확인 후 예약 완료 되니 <span class="nw">참고 해주세요</span></p></li>
@@ -300,7 +301,7 @@ section[id]{ scroll-margin-top:118px; }                          /* R-60 */
   <section class="sec alt visit" id="visit" aria-labelledby="visit-h">
     <div class="wrap">
       <div class="reveal">
-        <div class="head"><p class="label k">오시는 길</p><h2 id="visit-h" class="h2">Visit</h2></div>
+        <div class="head"><p class="label">Find us</p><h2 id="visit-h" class="h2">Visit</h2></div>
         <dl class="info">
           <div><dt>주소</dt><dd>경북 포항시 북구 중앙로419번길 7 <span class="nw">리앤유뷰티</span><small>우현동 94-9번지</small></dd></div>
           <div><dt>찾기</dt><dd>운문산막걸리, <span class="nw">우현경로당 옆입니다</span><small>대동우방으로 안 들어가고 탑마트 라인 <span class="nw">끝쪽 입니다</span></small></dd></div>
